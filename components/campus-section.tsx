@@ -27,16 +27,6 @@ interface CampusEvent {
 
 const campusEvents: CampusEvent[] = [
   {
-    id: "matreros-2026",
-    translationKey: "matreros2026",
-    imageUrl: "https://matreros.goatsports.ar/images/portada.jpg",
-    clubLogo: "/images/clubs/matreros.png",
-    isPast: false,
-    comingSoon: false,
-    link: "https://matreros.goatsports.ar",
-    openRegistration: true,
-  },
-  {
     id: "rosario-verano-2026",
     translationKey: "rosarioVerano2026",
     imageUrl: "https://rosario.goatsports.ar/images/portada-grupo.jpg",
@@ -76,6 +66,17 @@ const campusEvents: CampusEvent[] = [
     comingSoon: false,
     link: "https://summer.goatsports.ar",
     openRegistration: true,
+  },
+  {
+    id: "matreros-2026",
+    translationKey: "matreros2026",
+    imageUrl: "/images/matreros26.jpg",
+    clubLogo: "/images/clubs/matreros.png",
+    isPast: true,
+    comingSoon: false,
+    link: "https://matreros.goatsports.ar",
+    galleryUrl: "https://drive.google.com/drive/folders/1mT1kuVS-tLjALpvo5E9BzU-26fW8R1Hr",
+    openRegistration: false,
   },
   {
     id: "showcase-2026",
