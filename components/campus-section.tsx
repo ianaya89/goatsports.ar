@@ -27,17 +27,6 @@ interface CampusEvent {
 
 const campusEvents: CampusEvent[] = [
   {
-    id: "rosario-verano-2026",
-    translationKey: "rosarioVerano2026",
-    imageUrl: "https://rosario.goatsports.ar/images/portada-grupo.jpg",
-    clubLogo: "/images/clubs/damfield.png",
-    clubLogoBadge: true,
-    isPast: false,
-    comingSoon: false,
-    link: "https://rosario.goatsports.ar",
-    openRegistration: true,
-  },
-  {
     id: "daom-2026",
     translationKey: "daom2026",
     imageUrl: "https://daom.goatsports.ar/images/portada.jpg",
